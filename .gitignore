@@ -1,0 +1,13 @@
+# Python virtual environment
+.venv/
+
+# Byte‑compiled / cache files
+__pycache__/
+*.pyc
+
+# Sensitive environment file
+.env
+
+# IDE/editor settings
+.idea/
+.vscode/
